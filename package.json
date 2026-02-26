@@ -61,7 +61,7 @@
     "lint-staged": "^13.2.2",
     "nock": "^13.3.1",
     "pinst": "^3.0.0",
-    "rollup": "^3.23.0",
+    "rollup": "^3.30.0",
     "typescript": "^5.0.4",
     "vitest": "^0.31.1"
   },
